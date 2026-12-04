@@ -46,7 +46,7 @@ created, confirmed live, and killed.
 
 - `charly.yml` — the `tmux:` candy entity (the `package:` section and the
   `check:` assertions).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
